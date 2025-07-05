@@ -1,1 +1,15 @@
-Welcome to the comprobador wiki!
+# 🏫 UNIVERSIDAD PRIVADA DE TACNA
+## 👨‍🎓 Integrantes:
+- Elvis Leyva
+- Danilo Chite
+- Jerson Chambi
+- Jaime Flores
+---
+# 🚀 Proyecto: Desarrollo de un Sistema de Conversión y Organización de Documentos Técnicos en Markdown con Estructuración Automática y Control de Versiones para los estudiantes en la facultad de Ingeniería de Sistemas
+---
+## 📚 Contexto
+Proyecto dedicado a la conversion, mejora y publicación de archivos markdown
+---
+## 📌 ¿Qué encontrarás en esta Wiki?
+- 📖 [FD01_ORIGINAL (Mejorado)](FD01_ORIGINAL-(Mejorado))
+- 📖 [FD02_ORIGINAL (Mejorado)](FD02_ORIGINAL-(Mejorado))
